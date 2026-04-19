@@ -7,6 +7,10 @@ cd juice-shop
 npm install
 npm start
 
+## XSS
+
+<img src=x onerror=alert(1)>
+
 # Studi Kasus Bab 2
 
 ## Ekstrak Token
